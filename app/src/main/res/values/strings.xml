@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BMI-VM</string>
+    <string name="bmi_calculator">BMI Calculator</string>
+    <string name="weight">Weight</string>
+    <string name="height">Height</string>
+    <string name="your_bmi_is">Your bmi is: %1$s</string>
+    <string name="_1f">%.1f</string>
+</resources>
